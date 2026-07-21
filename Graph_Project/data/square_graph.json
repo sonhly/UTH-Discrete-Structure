@@ -1,0 +1,28 @@
+{
+    "vertices": [
+        "A",
+        "B",
+        "C",
+        "D"
+    ],
+    "edges": [
+        [
+            "A",
+            "B"
+        ],
+        [
+            "B",
+            "C"
+        ],
+        [
+            "C",
+            "D"
+        ],
+        [
+            "A",
+            "D"
+        ]
+    ],
+    "directed": false,
+    "weighted": false
+}
